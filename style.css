@@ -1,0 +1,19 @@
+/* Made in discord.gg/codeshare · astra-dev.com.tr */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #111827; color: #e5e7eb;
+       min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem; }
+h1 { margin-bottom: 1rem; }
+button { background: #6366f1; color: #fff; border: 0; border-radius: 6px; padding: .5rem 1rem;
+         font-size: 1rem; cursor: pointer; }
+button:hover { background: #4f46e5; }
+footer { margin-top: auto; padding-top: 2rem; font-size: .8rem; color: #6b7280; }
+
+.modes, .stats { display: flex; gap: 1rem; margin-bottom: 1rem; }
+.modes .active { background: #22c55e; }
+.text { max-width: 720px; font-size: 1.4rem; line-height: 2rem; font-family: ui-monospace, monospace;
+        background: #1f2937; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; }
+.text .ok { color: #22c55e; }
+.text .bad { color: #ef4444; text-decoration: underline; }
+.text .cur { border-left: 2px solid #facc15; }
+#input { width: 720px; max-width: 100%; padding: .6rem; font-size: 1.1rem; border-radius: 6px;
+         border: 1px solid #374151; background: #0b1220; color: #e5e7eb; margin-bottom: 1rem; }

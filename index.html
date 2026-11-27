@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- Made in discord.gg/codeshare · astra-dev.com.tr -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Typing Test</h1>
+  <div class="modes">
+    <button data-time="15">15s</button>
+    <button data-time="30" class="active">30s</button>
+    <button data-time="60">60s</button>
+  </div>
+  <div class="stats">
+    <span>Time: <b id="time">30</b></span>
+    <span>WPM: <b id="wpm">0</b></span>
+    <span>Accuracy: <b id="acc">100</b>%</span>
+    <span>Best: <b id="best">0</b></span>
+  </div>
+  <div id="text" class="text"></div>
+  <input id="input" autocomplete="off" spellcheck="false" placeholder="Start typing...">
+  <button id="restart">Restart</button>
+  <footer>Made in discord.gg/codeshare · astra-dev.com.tr</footer>
+  <script src="app.js"></script>
+</body>
+</html>
